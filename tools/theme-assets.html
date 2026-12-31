@@ -13,10 +13,18 @@
   html, body { margin: 0; height: 100%; overflow: hidden; background: #020705; }
   #tex { width: 100vw; height: 100vh; }
 
-  .scan { --scan: repeating-linear-gradient(180deg, rgba(57, 255, 148, 0.045) 0 1px, transparent 1px 4px); }
-  .frame { background: var(--scan), linear-gradient(180deg, #0a2a1f 0%, #05160f 52%, #020a07 100%); }
-  .toolbar { background: var(--scan), linear-gradient(180deg, #0b281d 0%, #081d15 100%); }
-  .tab { background: var(--scan), linear-gradient(180deg, #06180f 0%, #030e09 100%); }
+  .scan { --scan: repeating-linear-gradient(180deg, rgba(57, 255, 148, 0.03) 0 1px, transparent 1px 4px); }
+  /* Chrome anchors both textures to the top of the window: the tab strip shows rows 0-41 of theme_frame.png (never more
+     than 60), the selected tab rows ~8-50 of theme_toolbar.png, and the toolbar and bookmarks bar the rows below that.
+     Dark: a deep-emerald strip (WCAG luminance 0.03-0.08) lifts the tab icons off the page; the selected tab and toolbar
+     are a notch lighter (0.06-0.11), flat across the tab rows so the tab reads as raised.
+     Light: pale mint strip, porcelain toolbar.
+     Held to WCAG 2.x AA by tools/check-contrast.mjs: all text >= 4.5:1 and icons >= 3:1 on every pixel they can land on.
+     Not guaranteed: selected tab vs strip (1.3-1.7:1 dark, 1.1:1 light; it relies on tone and shape) and site favicons
+     that are near-black on the dark strip. Re-run the checker after changing any colour here. */
+  .frame { background: var(--scan), linear-gradient(180deg, #1f5841 0%, #174231 52%, #133729 100%); }
+  .toolbar { background: var(--scan), linear-gradient(180deg, #2a684f 0%, #2b6950 37%, #275f48 55%, #204f3c 100%); }
+  .tab { background: var(--scan), linear-gradient(180deg, #1b4e3a 0%, #163f2f 100%); }
 
   .light.scan { --scan: repeating-linear-gradient(180deg, rgba(0, 120, 70, 0.05) 0 1px, transparent 1px 4px); }
   .light.frame { background: var(--scan), linear-gradient(180deg, #e8f2ed 0%, #d6e6de 100%); }

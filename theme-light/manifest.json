@@ -20,7 +20,8 @@
       "frame_inactive": [226, 237, 231],
       "toolbar": [244, 249, 246],
       "tab_text": [12, 52, 36],
-      "tab_background_text": [62, 104, 86],
+      "tab_background_text": [46, 90, 72],
+      "tab_background_text_inactive": [46, 90, 72],
       "bookmark_text": [20, 74, 52],
       "toolbar_button_icon": [28, 96, 66],
       "omnibox_background": [228, 240, 234],
@@ -33,7 +34,8 @@
       "ntp_section_link": [0, 122, 72]
     },
     "tints": {
-      "buttons": [0.39, 0.5, 0.3]
+      "buttons": [0.39, 0.5, 0.3],
+      "frame_inactive": [-1.0, -1.0, -1.0]
     }
   }
 }
