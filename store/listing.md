@@ -104,7 +104,7 @@ ZIP: `dist/in-time-dark-theme-<version>.zip`
 Detailed description:
 
 ```text
-A black-green theme with neon accents. The frame, tabs, toolbar and address bar are deep green-black, text and icons are soft mint, and Chrome's own New Tab page gets a night skyline.
+A black-green theme with neon accents. A deep emerald tab strip lifts your tabs' icons off the dark, the selected tab and toolbar are a notch lighter, the address bar is deep green-black, text and icons are soft mint, and Chrome's own New Tab page gets a night skyline. Text and icons in the tab bar meet WCAG AA contrast.
 
 Pairs with the free In Time birthday-countdown new-tab extension for a clock that glows to match. Chrome wears one theme at a time; for the light look, install In Time — Light.
 
@@ -127,7 +127,7 @@ ZIP: `dist/in-time-light-theme-<version>.zip`
 Detailed description:
 
 ```text
-A calm, bright theme: porcelain white and pale mint with jade accents. The frame, tabs, toolbar and address bar are soft and light, with dark green text and icons that stay easy to read.
+A calm, bright theme: porcelain white and pale mint with jade accents. The frame, tabs, toolbar and address bar are soft and light, with dark green text and icons that stay easy to read. Text and icons in the tab bar meet WCAG AA contrast.
 
 Pairs with the free In Time birthday-countdown new-tab extension, which has a matching light mode. Chrome wears one theme at a time; for the dark look, install In Time — Dark.
 

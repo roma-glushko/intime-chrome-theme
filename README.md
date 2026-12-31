@@ -70,6 +70,7 @@ The extension has no build step and no dependencies. The tools need Node 22+, Go
 | Test the countdown maths in several time zones | `for tz in UTC America/New_York Europe/London Asia/Kolkata Asia/Kathmandu Pacific/Auckland Australia/Lord_Howe; do TZ=$tz node tools/test-core.js; done` |
 | Validate against the Web Store's limits (and that the two privacy-policy copies match), then build the upload ZIPs into `dist/` | `node tools/pack.mjs` |
 | Regenerate theme textures, icons and the dark theme's New Tab image | `tools/render-assets.sh` |
+| Check both themes' tab bars: text 4.5:1 and icons 3:1 (WCAG AA); `--strict` also enforces the selected-tab and favicon 3:1 rules | `node tools/check-contrast.mjs` |
 | Regenerate the store screenshots and promo tiles | `tools/render-store.sh` |
 
 Publishing steps and the dashboard copy are in [`store/listing.md`](store/listing.md).

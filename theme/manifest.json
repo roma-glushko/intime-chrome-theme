@@ -17,13 +17,14 @@
       "theme_ntp_background": "images/theme_ntp_background.png"
     },
     "colors": {
-      "frame": [2, 9, 6],
-      "frame_inactive": [4, 14, 10],
-      "toolbar": [8, 27, 20],
+      "frame": [27, 78, 58],
+      "frame_inactive": [27, 78, 58],
+      "toolbar": [42, 104, 79],
       "tab_text": [214, 255, 232],
-      "tab_background_text": [112, 176, 142],
-      "bookmark_text": [150, 230, 185],
-      "toolbar_button_icon": [140, 235, 180],
+      "tab_background_text": [246, 255, 250],
+      "tab_background_text_inactive": [246, 255, 250],
+      "bookmark_text": [205, 246, 224],
+      "toolbar_button_icon": [185, 245, 211],
       "omnibox_background": [4, 18, 13],
       "omnibox_text": [214, 255, 232],
       "ntp_background": [2, 7, 5],
@@ -34,7 +35,8 @@
       "ntp_section_link": [57, 255, 148]
     },
     "tints": {
-      "buttons": [0.39, 0.5, 0.8]
+      "buttons": [0.39, 0.5, 0.8],
+      "frame_inactive": [-1.0, -1.0, -1.0]
     },
     "properties": {
       "ntp_background_alignment": "bottom",
